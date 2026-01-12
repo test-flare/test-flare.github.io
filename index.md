@@ -1,16 +1,66 @@
 ---
 layout: default
-title: Test FLARE
+title: Home
 ---
 
+<section class="main-section">
+  <div class="main-content">
+    <h1>Advancing research on Flaky Tests</h1>
+    <p>Test FLARE is an EPSRC-funded research initiative advancing the research, tooling, datasets, and methodologies needed to identify and eliminate flaky tests in modern software systems..</p>
+    <a href="#mission" class="btn-primary">Get Started</a>
+  </div>
+</section>
 
-The cost of software failures is a huge burden to the worldwide economy. Consequently, software testing contributes to a large proportion of software development effort and cost. **Flaky tests** are a particular strain on software testing because they intermittently pass and fail without changes to tests or project code with often non-obvious causes. When flaky tests proliferate, developers may loose faith in their test suites, potentially exposing end-users to the consequences of software failures. Flaky tests are a common occurrence in industry, even for large companies with considerable resources to tackle them. **Test FLARE** is an EPSRC-funded project that will develop and empirically evaluate techniques capable of automatically reproducing flaky behaviour. It will also provide developers with automated, human-readable explanations that help them further understand the reasons for the flaky behaviour.
-
-## Objectives
-
-- **Develop automated techniques for synthetically reproducing environmental conditions.** We will formulate a search-based approach to identify the conditions in the execution environment (e.g. CPU speed, disk speed, etc.) that triggers flaky behaviour in a given test. We will do this by developing techniques that make automatic, non-functional changes to test/production code that accurately and efficiently mimic environmental effects during its execution.
-
-- **Develop automated search-based techniques for reliably reproducing different pass/fail flaky test outcomes.** We will define the search space of environmental conditions to explore. One important challenge will be the development of a fitness function that is capable of providing good guidance since not all instances of test flakiness are feasible to control.
-
-- **Develop automated techniques for explaining the sources of flakiness in code to developers.** We will develop techniques to provide human-understandable
-explanations for different types of flaky behaviour to developers so that they have the information needed to repair/remove flakiness from test suites, and prevent its recurrence in future.
+<section id="mission" class="mission-section">
+  <div class="mission-text">
+    <h2>What is Test Flare?</h2>
+    <p>
+      We aim to improve the reliability of automated testing by developing new tools,
+      datasets, and methodologies for identifying and mitigating flaky test behavior
+      across diverse software ecosystems.
+    </p>
+  </div>
+  <img src="/assets/images/mission-img.png" alt="Flaky Test Visualization" class="mission-img">
+</section>
+<section id="insights" class="insights-section">
+  <h2 class="">Latest Insights</h2>
+  <div class="insight-grid">
+    <div class="insight-card">
+      <div class="insight-img">
+        <img src="/assets/images/dataset.png" alt="Tooling & Datasets">
+      </div>
+      <div class="insight-body">
+        <h3>Explore Our Tools & Datasets</h3>
+        <p>Discover the diagnostic tools and datasets that power our research.</p>
+        <a href="/tools_and_datasets" class="insight-link">Read More →</a>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-img">
+      <img src="/assets/images/ICSE24_3.JPG" alt="Workshops">
+      </div>
+      <div class="insight-body">
+        <h3>Workshops & Training</h3>
+        <p>The International Flaky Test Workshops (FTW) bring together researchers and practitioners to explore the challenges and solutions related to flaky tests.</p>
+        <a href="/workshops" class="insight-link">View Workshops →</a>
+      </div>
+    </div>
+    <div class="insight-card">
+      <div class="insight-img">
+        <img src="/assets/images/published_research.png" alt="Publications">
+      </div>
+      <div class="insight-body">
+        <h3>Published Papers</h3>
+        <p>Explore academic outputs from the Test FLARE research team.</p>
+        <a href="/research" class="insight-link">Read Papers →</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="supported-by">
+  <h2>Supported By</h2>
+  <div class="supported-logos">
+    <img src="/assets/images/ukri-white.png" alt="UKRI Logo">
+    <img src="/assets/images/sheffield-whitebackground.png" alt="University of Sheffield Logo">
+  </div>
+</section>
