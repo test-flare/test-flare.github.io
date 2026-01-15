@@ -19,7 +19,7 @@ permalink: /tools_and_datasets
       <div id="tools-panel" class="tools-panel">
          <div class="tool-card">
             <h2>Pytest-flakefighters</h2>
-            <div class="tool-meta">Pytest Plugin · Flaky Test Detection & Classification</div>
+            <div class="tool-meta">Pytest Plugin · Available as an open-source Python package · Flaky Test Detection & Classification</div>
             <p>
                <strong>Pytest-flakefighters</strong> is a pytest plugin implementing flaky test failure detection and classification. The plugin is composed of a collection of heuristics that work together to determine whether a test failure is genuine or flaky.
             </p>
@@ -27,7 +27,8 @@ permalink: /tools_and_datasets
                These heuristics come in two flavours: those that execute <em>live after each test</em>, and those that run <em>after the entire test suite</em> completes. All heuristics extend the <code>FlakeFighter</code> base class and implement the <code>flaky_failure</code> method, which returns <code>true</code> when a failure is deemed flaky.
             </p>
             <div class="tool-actions">
-               <a class="tool-link" href="https://github.com/test-flare/pytest-flakefighters" target="_blank">View on GitHub →</a>
+               <a class="tool-link" href="https://github.com/test-flare/pytest-flakefighters" target="_blank">View on GitHub</a>
+               <a class="tool-link" href="https://pypi.org/project/pytest-flakefighters/" target="_blank">Install via PyPI</a>
             </div>
          </div>
       </div>
@@ -42,7 +43,7 @@ permalink: /tools_and_datasets
                The dataset contains all experimental artefacts required to reproduce the study, supporting transparency, repeatability, and further investigation into mutation-induced flaky test behaviour.
             </p>
             <div class="tool-actions">
-               <a class="tool-link" href="https://orda.shef.ac.uk/articles/dataset/Dataset_for_ICSE_2026_Paper_Test_Flimsiness_Characterizing_Flakiness_Induced_by_Mutation_to_the_Code_Under_Test_/30417847?file=58959484" target="_blank">Access Dataset →</a>
+               <a class="tool-link" href="https://orda.shef.ac.uk/articles/dataset/Dataset_for_ICSE_2026_Paper_Test_Flimsiness_Characterizing_Flakiness_Induced_by_Mutation_to_the_Code_Under_Test_/30417847?file=58959484" target="_blank">Access Dataset</a>
             </div>
          </div>
       </div>
